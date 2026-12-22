@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer signal ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-31,0a31,31 0,1 1,62 0a31,31 0,1 1,-62 0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#3DF5A623" />
+    <!-- Top dit + dah + dit motif (K = -.-) -->
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M31,48 L47,48 A4,4 0 0 1 51,52 L51,56 A4,4 0 0 1 47,60 L31,60 A4,4 0 0 1 27,56 L27,52 A4,4 0 0 1 31,48 Z" />
+    <path
+        android:fillColor="#2FD388"
+        android:pathData="M57,48 L59,48 A6,6 0 0 1 65,54 L65,54 A6,6 0 0 1 59,60 L57,60 A6,6 0 0 1 51,54 L51,54 A6,6 0 0 1 57,48 Z" />
+    <path
+        android:fillColor="#F5A623"
+        android:pathData="M71,48 L77,48 A4,4 0 0 1 81,52 L81,56 A4,4 0 0 1 77,60 L71,60 A4,4 0 0 1 67,56 L67,52 A4,4 0 0 1 71,48 Z" />
+    <!-- Signal bar accents -->
+    <path
+        android:fillColor="#F5A623"
+        android:fillAlpha="0.55"
+        android:pathData="M42,35 L66,35 A2,2 0 0 1 66,39 L42,39 A2,2 0 0 1 42,35 Z" />
+    <path
+        android:fillColor="#F5A623"
+        android:fillAlpha="0.55"
+        android:pathData="M42,69 L66,69 A2,2 0 0 1 66,73 L42,73 A2,2 0 0 1 42,69 Z" />
+</vector>
